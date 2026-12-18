@@ -13,7 +13,7 @@ body {
   border: 5px solid white;
   left: 0;
   position: absolute;
-  background-image: img("PongBackground.gif");
+  background-image: "PongBackground.gif";
   background-size: cover;
 }
 
