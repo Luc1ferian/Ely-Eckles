@@ -16,7 +16,7 @@ body {
   left: 50%;
   transform: translate(-50%, -50%);
   background-image: url("PongBackground.gif");
-  background-size: 100% calc(100% + 50px);
+  background-size: 120% calc(120% + 50px);
   background-position: center;
   background-repeat: no-repeat;
 }
