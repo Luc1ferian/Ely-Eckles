@@ -76,6 +76,16 @@ function gameProcess() {
 
   ambientSound.player.playbackRate = 1
 
+  setTimeout(() => {
+  console.log(
+    "game:", game.volume,
+    "master:", Tone.Master.volume.value,
+    "ambient:", ambientSound.player.volume.value,
+    "mute:", game.mute,
+    "audio:", Tone.context.state
+  );
+}, 2000);
+
   
   //EVENTS
   // this is a non-persistant event so it only needs to be checked
